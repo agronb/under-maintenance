@@ -180,12 +180,11 @@ const Welcome = () => {
         <div className="container mx-auto max-w-6xl">
           <div className="grid md:grid-cols-4 gap-8 mb-8">
             <div>
-              <div className="flex items-center space-x-2 mb-4">
-                <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
-                  <Zap className="w-5 h-5 text-white" />
-                </div>
-                <span className="text-xl font-bold">KESCO</span>
-              </div>
+              <img 
+                src="https://customer-assets.emergentagent.com/job_kesco-starter/artifacts/4ljo53dx_logo-color_4Ns2pLCrAB.svg" 
+                alt="KESCO Logo" 
+                className="h-10 w-auto mb-4"
+              />
               <p className="text-slate-400 text-sm leading-relaxed">
                 Powering your future with reliable and sustainable energy solutions.
               </p>
