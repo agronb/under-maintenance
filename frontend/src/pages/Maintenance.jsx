@@ -127,14 +127,17 @@ const Maintenance = () => {
                 Need urgent assistance? Contact our support team:
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="mailto:support@kesco.co.ke" className="flex items-center justify-center gap-2 text-blue-600 hover:text-blue-700 transition-colors">
-                  <Mail className="w-5 h-5" />
-                  <span className="font-medium">support@kesco.co.ke</span>
-                </a>
-                <a href="tel:+254700000000" className="flex items-center justify-center gap-2 text-blue-600 hover:text-blue-700 transition-colors">
+                <a href="tel:0800 791 00" className="flex items-center justify-center gap-2 text-blue-600 hover:text-blue-700 transition-colors">
                   <Phone className="w-5 h-5" />
-                  <span className="font-medium">+254 700 000 000</span>
+                  <span className="font-medium">0800 791 00 (Toll Free)</span>
                 </a>
+                <a href="mailto:info@kesco-energy.com" className="flex items-center justify-center gap-2 text-blue-600 hover:text-blue-700 transition-colors">
+                  <Mail className="w-5 h-5" />
+                  <span className="font-medium">info@kesco-energy.com</span>
+                </a>
+              </div>
+              <div className="text-center mt-4">
+                <p className="text-sm text-slate-600">Emergency Line: <a href="tel:1999" className="text-blue-600 font-bold">#1999</a></p>
               </div>
             </div>
 
