@@ -109,21 +109,21 @@ const Welcome = () => {
         <div className="container mx-auto max-w-6xl">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-4xl font-bold text-slate-900 mb-6">About Premium</h2>
+              <h2 className="text-4xl font-bold text-slate-900 mb-6">About KESCO</h2>
               <p className="text-slate-600 text-lg leading-relaxed mb-6">
-                Premium has been a leading provider of energy solutions, committed to delivering reliable power and exceptional service to our customers.
+                Founded in 2015, KESCO is one of the key players in Kosovo's electricity sector, ensuring secure, reliable, and sustainable energy supply for over 700,000 customers including households, businesses, and public institutions.
               </p>
               <p className="text-slate-600 text-lg leading-relaxed mb-6">
-                With state-of-the-art infrastructure and a dedicated team, we ensure uninterrupted power supply and sustainable energy practices.
+                Operating with international experience from the prestigious Limak and Çalik consortium, we adhere to the highest international standards and ISO certifications for quality and sustainable management.
               </p>
               <div className="grid grid-cols-2 gap-6 pt-4">
                 <div>
-                  <div className="text-3xl font-bold text-blue-600 mb-2">99.9%</div>
-                  <div className="text-slate-600">Uptime</div>
+                  <div className="text-3xl font-bold text-blue-600 mb-2">700K+</div>
+                  <div className="text-slate-600">Customers</div>
                 </div>
                 <div>
-                  <div className="text-3xl font-bold text-blue-600 mb-2">24/7</div>
-                  <div className="text-slate-600">Support</div>
+                  <div className="text-3xl font-bold text-blue-600 mb-2">26</div>
+                  <div className="text-slate-600">Service Centers</div>
                 </div>
               </div>
             </div>
