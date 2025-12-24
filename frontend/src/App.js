@@ -1,6 +1,5 @@
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Welcome from "./pages/Welcome";
 import Maintenance from "./pages/Maintenance";
 
 function App() {
@@ -8,8 +7,8 @@ function App() {
     <div className="App">
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Welcome />} />
-          <Route path="/maintenance" element={<Maintenance />} />
+          <Route path="/" element={<Maintenance />} />
+          <Route path="*" element={<Maintenance />} />
         </Routes>
       </BrowserRouter>
     </div>
