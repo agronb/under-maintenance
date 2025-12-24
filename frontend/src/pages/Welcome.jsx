@@ -37,13 +37,13 @@ const Welcome = () => {
         <div className="container mx-auto max-w-6xl">
           <div className="text-center space-y-6">
             <div className="inline-block px-4 py-2 bg-blue-50 rounded-full mb-4">
-              <span className="text-blue-600 font-medium text-sm">Powering Your Future</span>
+              <span className="text-blue-600 font-medium text-sm">Leader in Energy, Inspiration for the Future</span>
             </div>
             <h1 className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight">
-              Welcome to <span className="text-blue-600">Premium</span>
+              Welcome to <span className="text-blue-600">KESCO Premium</span>
             </h1>
             <p className="text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
-              Your trusted partner in reliable energy solutions. We deliver excellence in power distribution and customer service.
+              Kosovo's leading electricity supplier serving over 700,000 customers with sustainable, reliable, and high-quality energy solutions.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-6">
               <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-6 text-lg transition-all hover:scale-105">
