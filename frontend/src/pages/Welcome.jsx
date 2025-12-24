@@ -147,8 +147,9 @@ const Welcome = () => {
                 <div className="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Phone className="w-6 h-6 text-blue-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">Phone</h3>
-                <p className="text-slate-600">+254 700 000 000</p>
+                <h3 className="font-bold text-slate-900 mb-2">Call Center</h3>
+                <p className="text-slate-600">0800 791 00 (Toll Free)</p>
+                <p className="text-sm text-slate-500 mt-1">Mon-Fri: 8:30 - 16:30</p>
               </CardContent>
             </Card>
 
@@ -158,7 +159,8 @@ const Welcome = () => {
                   <Mail className="w-6 h-6 text-blue-600" />
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">Email</h3>
-                <p className="text-slate-600">info@kesco.co.ke</p>
+                <p className="text-slate-600">info@kesco-energy.com</p>
+                <p className="text-sm text-slate-500 mt-1">Business: bizline@kesco-energy.com</p>
               </CardContent>
             </Card>
 
@@ -167,8 +169,9 @@ const Welcome = () => {
                 <div className="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <MapPin className="w-6 h-6 text-blue-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">Location</h3>
-                <p className="text-slate-600">Nairobi, Kenya</p>
+                <h3 className="font-bold text-slate-900 mb-2">Emergency Line</h3>
+                <p className="text-slate-600">#1999</p>
+                <p className="text-sm text-slate-500 mt-1">For emergencies only</p>
               </CardContent>
             </Card>
           </div>
