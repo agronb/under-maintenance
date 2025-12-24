@@ -11,11 +11,12 @@ const Welcome = () => {
       <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-2">
-              <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
-                <Zap className="w-6 h-6 text-white" />
-              </div>
-              <span className="text-2xl font-bold text-slate-900">KESCO</span>
+            <div className="flex items-center space-x-3">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_kesco-starter/artifacts/4ljo53dx_logo-color_4Ns2pLCrAB.svg" 
+                alt="KESCO Logo" 
+                className="h-12 w-auto"
+              />
             </div>
             <nav className="hidden md:flex space-x-8">
               <a href="#services" className="text-slate-600 hover:text-blue-600 transition-colors">Services</a>
