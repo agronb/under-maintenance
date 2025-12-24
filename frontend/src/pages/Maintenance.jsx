@@ -16,7 +16,7 @@ const Maintenance = () => {
         <img 
           src="https://customer-assets.emergentagent.com/job_kesco-starter/artifacts/4ljo53dx_logo-color_4Ns2pLCrAB.svg" 
           alt="KESCO Logo" 
-          className="h-16 w-auto drop-shadow-2xl"
+          className="h-16 w-auto drop-shadow-2xl animate-logo-glow"
         />
       </div>
 
