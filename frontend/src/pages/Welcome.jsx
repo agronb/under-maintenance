@@ -62,7 +62,7 @@ const Welcome = () => {
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-slate-900 mb-4">Our Services</h2>
-            <p className="text-slate-600 text-lg">Comprehensive energy solutions for your needs</p>
+            <p className="text-slate-600 text-lg">Comprehensive electricity solutions for all customers</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             <Card className="border-2 hover:border-blue-200 transition-all hover:shadow-lg">
@@ -70,9 +70,9 @@ const Welcome = () => {
                 <div className="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6">
                   <Power className="w-8 h-8 text-blue-600" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-3">Reliable Power</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">Universal Service Supply</h3>
                 <p className="text-slate-600 leading-relaxed">
-                  24/7 uninterrupted power supply with advanced distribution networks and backup systems.
+                  Secure, reliable, and sustainable electricity supply for households, businesses, and public institutions across Kosovo.
                 </p>
               </CardContent>
             </Card>
@@ -82,9 +82,9 @@ const Welcome = () => {
                 <div className="w-14 h-14 bg-green-100 rounded-xl flex items-center justify-center mb-6">
                   <Shield className="w-8 h-8 text-green-600" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-3">Safe & Secure</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">Business Solutions</h3>
                 <p className="text-slate-600 leading-relaxed">
-                  Industry-leading safety standards and secure infrastructure for peace of mind.
+                  Dedicated support lines and priority service for businesses with specialized energy solutions for enterprise growth.
                 </p>
               </CardContent>
             </Card>
@@ -94,9 +94,9 @@ const Welcome = () => {
                 <div className="w-14 h-14 bg-orange-100 rounded-xl flex items-center justify-center mb-6">
                   <Clock className="w-8 h-8 text-orange-600" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-3">Quick Support</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">24/7 Customer Support</h3>
                 <p className="text-slate-600 leading-relaxed">
-                  Fast response times and dedicated customer support available around the clock.
+                  Modern call center, eKESCO app, 26 customer care centers, and 29 payment points ensuring convenient access.
                 </p>
               </CardContent>
             </Card>
