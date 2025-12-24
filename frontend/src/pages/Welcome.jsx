@@ -109,9 +109,9 @@ const Welcome = () => {
         <div className="container mx-auto max-w-6xl">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-4xl font-bold text-slate-900 mb-6">About KESCO</h2>
+              <h2 className="text-4xl font-bold text-slate-900 mb-6">About Premium</h2>
               <p className="text-slate-600 text-lg leading-relaxed mb-6">
-                KESCO has been a leading provider of energy solutions, committed to delivering reliable power and exceptional service to our customers.
+                Premium has been a leading provider of energy solutions, committed to delivering reliable power and exceptional service to our customers.
               </p>
               <p className="text-slate-600 text-lg leading-relaxed mb-6">
                 With state-of-the-art infrastructure and a dedicated team, we ensure uninterrupted power supply and sustainable energy practices.
