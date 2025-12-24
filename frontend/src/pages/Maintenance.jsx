@@ -81,6 +81,17 @@ const Maintenance = () => {
           50% { text-shadow: 0 0 30px rgba(59, 130, 246, 0.8), 0 0 60px rgba(59, 130, 246, 0.5); }
         }
         
+        @keyframes logo-glow {
+          0%, 70%, 100% { 
+            filter: drop-shadow(0 0 0px rgba(59, 130, 246, 0));
+          }
+          75%, 95% { 
+            filter: drop-shadow(0 0 20px rgba(59, 130, 246, 0.8)) 
+                    drop-shadow(0 0 40px rgba(59, 130, 246, 0.6))
+                    drop-shadow(0 0 60px rgba(59, 130, 246, 0.4));
+          }
+        }
+        
         @keyframes float-particle {
           0%, 100% { transform: translateY(0px); opacity: 0.3; }
           50% { transform: translateY(-100px); opacity: 0.8; }
@@ -120,6 +131,10 @@ const Maintenance = () => {
         
         .animate-glow {
           animation: glow 3s ease-in-out infinite;
+        }
+        
+        .animate-logo-glow {
+          animation: logo-glow 4s ease-in-out infinite;
         }
         
         .animate-float-particle {
